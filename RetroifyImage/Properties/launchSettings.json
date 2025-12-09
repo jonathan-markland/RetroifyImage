@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "RetroifyImage": {
+      "commandName": "Project",
+      "workingDirectory": "C:\\Users\\jmarkland\\source\\repos\\RetroifyImage\\Images"
+    }
+  }
+}
